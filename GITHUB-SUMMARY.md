@@ -2,8 +2,8 @@
 
 ## Commit title
 
-`Move Louder Still to current-release position`
+`Credit Eden Rue on Dust To Grace Reimagined`
 
 ## Description
 
-Moves Louder Still to the top of the Discover and Ashan Levi release lists while preserving the existing links, artwork, and release-day wording.
+Updates the Dust To Grace (Reimagined) feature and social previews to credit Eden Rue while preserving Ashan Levi as the primary artist and keeping the November 6 pre-save campaign unchanged.

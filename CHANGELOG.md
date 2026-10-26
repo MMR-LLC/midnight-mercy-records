@@ -1,4 +1,17 @@
 
+## v2.10.9 — Dust To Grace (Reimagined) Credits
+
+- Updates the Dust To Grace (Reimagined) feature and social-preview descriptions to credit Eden Rue on the album.
+- Keeps Ashan Levi as the primary artist while presenting the project as Ashan Levi featuring Eden Rue.
+
+## v2.10.8 — Dust To Grace (Reimagined) Pre-save
+
+- Adds Dust To Grace (Reimagined) as the top featured release on `/discover/` and `/ashanlevi/`.
+- Adds the November 6, 2026 release date, 13-song album description, and official HyperFollow pre-save link.
+- Adds an optimized 1400×1400 website cover while preserving the supplied 2048×2048 source image.
+- Updates Ashan Levi and Discover social-link previews to use the new album cover.
+- Automatically changes the Ashan Levi feature from pre-save to out now on November 6 in the America/New_York time zone.
+
 ## v2.10.7 — Current Release Ordering
 
 - Moves Louder Still to the top of the release list on `/discover/`.
