@@ -8,10 +8,10 @@ window.DISCOVER_CONFIG = {
     dtgReimagined: {
       title: "Dust To Grace (Reimagined)",
       subtitle: "Ashan Levi featuring Eden Rue · 13 songs",
-      releaseDate: "Release Date • November 6, 2026",
+      releaseDate: "Released • November 6, 2026",
       artwork: "../assets/albums/dust-to-grace-reimagined-web.jpg",
       artworkAlt: "Dust To Grace Reimagined album cover artwork featuring Ashan Levi and Eden Rue",
-      url: "https://distrokid.com/hyperfollow/ashanlevi/dust-to-grace-reimagined",
+      url: "https://open.spotify.com/album/0mFT9Plsak7KcYudPW9538",
       openInNewTab: true
     },
     sweets: {
@@ -43,7 +43,6 @@ window.DISCOVER_CONFIG = {
     }
   },
   timeline: [
-    { from: "0000-01-01", primary: "dtgReimagined", primaryLabel: "COMING NOVEMBER 6", primaryCta: "Pre-save now →", secondary: "redemption", secondaryLabel: "OUT NOW", secondaryCta: "Listen now →" },
-    { from: "2026-11-06", primary: "dtgReimagined", primaryLabel: "OUT NOW", primaryCta: "Listen now →", secondary: "redemption", secondaryLabel: "OUT NOW", secondaryCta: "Listen now →" }
+    { from: "0000-01-01", primary: "dtgReimagined", primaryLabel: "OUT NOW", primaryCta: "Listen on Spotify →", secondary: "redemption", secondaryLabel: "OUT NOW", secondaryCta: "Listen now →" }
   ]
 };

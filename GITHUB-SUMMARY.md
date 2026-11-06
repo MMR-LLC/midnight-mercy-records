@@ -2,8 +2,8 @@
 
 ## Commit title
 
-`Credit Eden Rue on Dust To Grace Reimagined`
+`Release Dust To Grace Reimagined across the MMR website`
 
 ## Description
 
-Updates the Dust To Grace (Reimagined) feature and social previews to credit Eden Rue while preserving Ashan Levi as the primary artist and keeping the November 6 pre-save campaign unchanged.
+Moves Dust To Grace (Reimagined) from pre-save to out now across the homepage, Music, Discover, Ashan Levi, and Eden Rue pages. Adds the official Spotify album link and player, keeps the listen-everywhere link, and preserves the Eden Rue feature credit.

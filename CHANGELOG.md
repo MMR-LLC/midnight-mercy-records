@@ -339,3 +339,10 @@
 - Added the collaboration and pre-save link to Ashan Levi’s page.
 - Added both upcoming releases to the main Discover hub.
 - Preserved the Instagram mobile hero framing fix.
+## v2.10.10 — Dust To Grace (Reimagined) Out Now
+
+- Changes the album campaign from pre-save to out now across the homepage, Music, Discover, Ashan Levi, and Eden Rue pages.
+- Adds the official Spotify album link and embedded album player.
+- Keeps the DistroKid HyperFollow as the listen-everywhere destination.
+- Preserves the Ashan Levi featuring Eden Rue credit and 13-song album description.
+
