@@ -346,3 +346,9 @@
 - Keeps the DistroKid HyperFollow as the listen-everywhere destination.
 - Preserves the Ashan Levi featuring Eden Rue credit and 13-song album description.
 
+## v2.10.11 — Simplified Ashan Levi Page
+
+- Focuses the Ashan Levi page on Dust To Grace (Reimagined), Louder Still, and The Part Where You Leave.
+- Moves Sweets, REDEMPTION, and older releases behind one Explore more music link.
+- Keeps all streaming services, the direct Midnight Mercy Records link, the free guide, and the collapsed AI disclosure.
+

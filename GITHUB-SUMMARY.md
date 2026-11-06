@@ -2,8 +2,8 @@
 
 ## Commit title
 
-`Release Dust To Grace Reimagined across the MMR website`
+`Simplify Ashan Levi release page`
 
 ## Description
 
-Moves Dust To Grace (Reimagined) from pre-save to out now across the homepage, Music, Discover, Ashan Levi, and Eden Rue pages. Adds the official Spotify album link and player, keeps the listen-everywhere link, and preserves the Eden Rue feature credit.
+Reduces the Ashan Levi page to three focused release cards: Dust To Grace (Reimagined), Louder Still, and The Part Where You Leave. Moves Sweets, REDEMPTION, and the rest of the catalog behind one Explore more music link while preserving streaming, MMR, guide, and disclosure links.
